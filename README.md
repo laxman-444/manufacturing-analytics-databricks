@@ -100,6 +100,3 @@ Units produced, output vs ideal, top factory, top product category, top machine,
 
 `machine_id`, `production_id`, `inspection_id` and `downtime_id` are unique; files are appended to the landing volume; Power BI can replace the AI/BI Dashboard if required.
 
-## License
-
-MIT
